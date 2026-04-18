@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTuber olmaya hazır mısın?</title>
+  <meta
+    name="description"
+    content="Tek tıkla tüm videon hazır. Erken erişim için bekleme listesine katıl."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="noise"></div>
+
+  <main class="hero">
+    <section class="hero-left">
+      <div class="eyebrow">EARLY ACCESS</div>
+
+      <h1>YouTuber olmaya hazır mısın?</h1>
+
+      <p class="lead">
+        Sen de en ön sıradan lansmana yerini ayırtmak istemez misin?
+      </p>
+
+      <p class="sublead">
+        Tek tıkla tüm videon hazır. Her yeni arkadaşını davet edene,
+        lansman günü indirim kuponu hediye.
+      </p>
+
+      <div class="trust-row">
+        <span>Yüz göstermeden üret</span>
+        <span>Edit yok</span>
+        <span>Uzun video üretimi</span>
+      </div>
+
+      <form id="waitlist-form" class="waitlist-form">
+        <input
+          type="text"
+          id="full_name"
+          placeholder="Adın"
+          required
+        />
+
+        <input
+          type="email"
+          id="email"
+          placeholder="E-posta adresin"
+          required
+        />
+
+        <button type="submit">Yerimi ayırt</button>
+      </form>
+
+      <p id="message"></p>
+    </section>
+
+    <section class="hero-right">
+      <div class="visual-wrap">
+        <div class="tagline">Just prompt. That’s it.</div>
+
+        <div class="creator-ghost">
+          <div class="ghost-head"></div>
+          <div class="ghost-body"></div>
+        </div>
+
+        <div class="particles p1"></div>
+        <div class="particles p2"></div>
+        <div class="particles p3"></div>
+
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+
+        <div class="device">
+          <div class="device-top">
+            <span></span><span></span><span></span>
+          </div>
+
+          <div class="device-screen">
+            <div class="screen-label">Prompt</div>
+            <div class="prompt-card">
+              “30 min travel vlog, no face”
+            </div>
+
+            <div class="screen-flow">
+              <div class="flow-item">
+                <div class="dot"></div>
+                <span>Script built</span>
+              </div>
+              <div class="flow-item">
+                <div class="dot"></div>
+                <span>Scenes arranged</span>
+              </div>
+              <div class="flow-item active">
+                <div class="dot"></div>
+                <span>Long-form video ready</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
